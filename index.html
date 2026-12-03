@@ -1,48 +1,46 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#14B789">
 
-        <meta name="description" content="">
+        <meta name="description" content="Portofolio Dimas Teristian Sugiyono, siswa SMK Negeri 1 Maja yang belajar desain web dan front-end development.">
         <meta name="author" content="DimmJongUn">
 
-        <title>Portofolio</title>
+        <title>Portofolio | Dimas Teristian S.</title>
+
         <!-- CSS FILES -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
-        
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 
-        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/css/vendor/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/css/bootstrap-icons.css" rel="stylesheet">
+        <link href="assets/css/vendor/magnific-popup.css" rel="stylesheet">
+        <link href="assets/css/style.css" rel="stylesheet">
 
-        <link href="css/bootstrap-icons.css" rel="stylesheet">
-
-        <link href="css/magnific-popup.css" rel="stylesheet">
-
-        <link href="css/templatemo-first-portfolio-style.css" rel="stylesheet">
-        
+        <noscript>
+            <style>.preloader { display: none; }</style>
+        </noscript>
     </head>
-    
+
     <body>
 
-        <section class="preloader">
+        <section class="preloader" aria-hidden="true">
             <div class="spinner">
-                <span class="spinner-rotate"></span>    
+                <span class="spinner-rotate"></span>
             </div>
         </section>
 
         <nav class="navbar navbar-expand-lg">
             <div class="container">
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Buka menu navigasi">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <a href="index.html" class="navbar-brand mx-auto mx-lg-0">Portofolio</a>
-
-                
+                <a href="#section_1" class="navbar-brand mx-auto mx-lg-0">Portofolio</a>
 
                 <div class="collapse navbar-collapse" id="navbarNav">
                     <ul class="navbar-nav ms-lg-5">
@@ -66,8 +64,6 @@
                             <a class="nav-link click-scroll" href="#section_5">Contact</a>
                         </li>
                     </ul>
-
-                   
                 </div>
 
             </div>
@@ -75,14 +71,15 @@
 
         <main>
 
+            <!-- HERO -->
             <section class="hero d-flex justify-content-center align-items-center" id="section_1">
                 <div class="container">
-                    <div class="row">
+                    <div class="row align-items-center">
 
                         <div class="col-lg-7 col-12">
                             <div class="hero-text">
                                 <div class="hero-title-wrap d-flex align-items-center mb-4">
-                                    <img src="images/happy-bearded-young-man.jpg" class="avatar-image avatar-image-large img-fluid" alt="">
+                                    <img src="assets/images/avatar.jpg" class="avatar-image avatar-image-large img-fluid" alt="Foto profil Dimas" fetchpriority="high">
 
                                     <h1 class="hero-title ms-3 mb-0">Halo teman!</h1>
                                 </div>
@@ -93,23 +90,24 @@
                         </div>
 
                         <div class="col-lg-5 col-12 position-relative">
-                            <div class="hero-image-wrap"></div>
-                            <img src="images/Picsart_25-05-21_16-14-58-408.png" class="hero-image img-fluid" alt="">
+                            <div class="hero-image-wrap">
+                                <img src="assets/images/hero-profil.png" class="hero-image img-fluid" alt="Ilustrasi profil Dimas" fetchpriority="high">
+                            </div>
                         </div>
 
                     </div>
                 </div>
 
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#535da1" fill-opacity="1" d="M0,160L24,160C48,160,96,160,144,138.7C192,117,240,75,288,64C336,53,384,75,432,106.7C480,139,528,181,576,208C624,235,672,245,720,240C768,235,816,213,864,186.7C912,160,960,128,1008,133.3C1056,139,1104,181,1152,202.7C1200,224,1248,224,1296,197.3C1344,171,1392,117,1416,90.7L1440,64L1440,0L1416,0C1392,0,1344,0,1296,0C1248,0,1200,0,1152,0C1104,0,1056,0,1008,0C960,0,912,0,864,0C816,0,768,0,720,0C672,0,624,0,576,0C528,0,480,0,432,0C384,0,336,0,288,0C240,0,192,0,144,0C96,0,48,0,24,0L0,0Z"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" aria-hidden="true" focusable="false"><path fill="#535da1" fill-opacity="1" d="M0,160L24,160C48,160,96,160,144,138.7C192,117,240,75,288,64C336,53,384,75,432,106.7C480,139,528,181,576,208C624,235,672,245,720,240C768,235,816,213,864,186.7C912,160,960,128,1008,133.3C1056,139,1104,181,1152,202.7C1200,224,1248,224,1296,197.3C1344,171,1392,117,1416,90.7L1440,64L1440,0L1416,0C1392,0,1344,0,1296,0C1248,0,1200,0,1152,0C1104,0,1056,0,1008,0C960,0,912,0,864,0C816,0,768,0,720,0C672,0,624,0,576,0C528,0,480,0,432,0C384,0,336,0,288,0C240,0,192,0,144,0C96,0,48,0,24,0L0,0Z"></path></svg>
             </section>
 
-
+            <!-- ABOUT -->
             <section class="about section-padding" id="section_2">
                 <div class="container">
-                    <div class="row">
+                    <div class="row align-items-center">
 
                         <div class="col-lg-6 col-12">
-                            <img src="images/dimm1.jpg" class="about-image img-fluid" alt="">
+                            <img src="assets/images/about-profil.jpg" class="about-image img-fluid" alt="Dimas di depan komputer" loading="lazy">
                         </div>
 
                         <div class="col-lg-6 col-12 mt-5 mt-lg-0">
@@ -118,16 +116,16 @@
                                 <div class="section-title-wrap d-flex justify-content-end align-items-center mb-4">
                                     <h2 class="text-white me-4 mb-0">tentang saya</h2>
 
-                                    <img src="images/happy-bearded-young-man.jpg" class="avatar-image img-fluid" alt="">
+                                    <img src="assets/images/avatar.jpg" class="avatar-image img-fluid" alt="Foto profil Dimas" loading="lazy">
                                 </div>
 
                                 <h3 class="pt-2 mb-3">Dimas Teristian S</h3>
 
-                                  <p>
-                                    Hai! Aku Dimas — seorang siswa yang lagi eksplor dunia desain web & front-end development. Aku mulai tertarik ngoding dari hal-hal kecil, kayak ngedit template & bermain game, sampai akhirnya sekarang belajar bikin website dari nol.
-                            aku belajar berbagai hal mulai dari HTML, CSS, & JavaScript. Fokusku lebih ke bikin tampilan web menjadi menarik dilihat dan juga nyaman dipakai.
-                                  </p>
-                                 
+                                <p>
+                                    Hai! Aku Dimas &mdash; seorang siswa yang lagi eksplor dunia desain web &amp; front-end development. Aku mulai tertarik ngoding dari hal-hal kecil, kayak ngedit template &amp; bermain game, sampai akhirnya sekarang belajar bikin website dari nol.
+                                    Aku belajar berbagai hal mulai dari HTML, CSS, &amp; JavaScript. Fokusku lebih ke bikin tampilan web menjadi menarik dilihat dan juga nyaman dipakai.
+                                </p>
+
                             </div>
                         </div>
 
@@ -135,6 +133,7 @@
                 </div>
             </section>
 
+            <!-- INFO & MINAT -->
             <section class="featured section-padding">
                 <div class="container">
                     <div class="row">
@@ -142,32 +141,32 @@
                         <div class="col-lg-6 col-12">
                             <div class="profile-thumb">
                                 <div class="profile-title">
-                                    <h4 class="mb-0">Informasi, Minat & Bakat</h4>
+                                    <h4 class="mb-0">Informasi, Minat &amp; Bakat</h4>
                                 </div>
 
                                 <div class="profile-body">
                                     <p>
-                                        <span class="profile-small-title">Nama</span> 
+                                        <span class="profile-small-title">Nama</span>
                                         <span>Dimas Teristian Sugiyono</span>
                                     </p>
 
                                     <p>
-                                        <span class="profile-small-title">Lahir</span> 
+                                        <span class="profile-small-title">Lahir</span>
                                         <span>11 Maret, 2008</span>
                                     </p>
 
                                     <p>
-                                        <span class="profile-small-title">Sekolah</span> 
-                                         <span>SMK Negeri 1 Maja</span>
+                                        <span class="profile-small-title">Sekolah</span>
+                                        <span>SMK Negeri 1 Maja</span>
                                     </p>
 
                                     <p>
-                                        <span class="profile-small-title">Jurusan</span> 
-                                         <span>Pengembangan Perangkat Lunak dan Gim</span>
+                                        <span class="profile-small-title">Jurusan</span>
+                                        <span>Pengembangan Perangkat Lunak dan Gim</span>
                                     </p>
 
                                     <p>
-                                        <span class="profile-small-title">Lokasi</span> 
+                                        <span class="profile-small-title">Lokasi</span>
                                         <span>Majalengka</span>
                                     </p>
                                 </div>
@@ -183,7 +182,7 @@
                                         <p class="featured-text">Tampil simpel, tetap keren</p>
                                     </div>
 
-                                    <div class="col-lg-6 col-6 featured-border-start featured-border-bottom ps-5 py-2">
+                                    <div class="col-lg-6 col-6 featured-border-start featured-border-bottom ps-lg-5 py-2">
                                         <strong class="featured-numbers">Content Creator</strong>
 
                                         <p class="featured-text">Bikin ide jadi tontonan</p>
@@ -195,7 +194,7 @@
                                         <p class="featured-text">Main bukan main-main</p>
                                     </div>
 
-                                    <div class="col-lg-6 col-6 featured-border-start ps-5 pt-4">
+                                    <div class="col-lg-6 col-6 featured-border-start ps-lg-5 pt-4">
                                         <strong class="featured-numbers">Editor</strong>
 
                                         <p class="featured-text">Potong, susun, jadi karya</p>
@@ -208,13 +207,14 @@
                 </div>
             </section>
 
+            <!-- SKILL -->
             <section class="services section-padding" id="section_3">
                 <div class="container">
                     <div class="row">
 
                         <div class="col-lg-10 col-12 mx-auto">
                             <div class="section-title-wrap d-flex justify-content-center align-items-center mb-5">
-                                <img src="images/skill.jfif" class="avatar-image img-fluid" alt="">
+                                <img src="assets/images/skill-avatar.jfif" class="avatar-image img-fluid" alt="Ilustrasi belajar coding" loading="lazy">
 
                                 <h2 class="text-white ms-4 mb-0">Skill Coding</h2>
                             </div>
@@ -227,11 +227,10 @@
                                         </div>
 
                                         <p>Pelajaran HTML ini cukup ringan dan menyenangkan, cocok untuk yang baru mulai belajar dunia web karena tidak memerlukan logika pemrograman yang rumit.</p>
-                            
+
                                         <div class="services-icon-wrap d-flex justify-content-center align-items-center">
-                                            <i class="services-icon bi bi-code-slash"></i>
+                                            <i class="services-icon bi bi-code-slash" aria-hidden="true"></i>
                                         </div>
-                                        
                                     </div>
                                 </div>
 
@@ -244,10 +243,8 @@
                                         <p>Setelah memahami HTML, belajar CSS terasa menyenangkan karena kita bisa langsung melihat bagaimana perubahan kode memengaruhi desain halaman.</p>
 
                                         <div class="services-icon-wrap d-flex justify-content-center align-items-center">
-                                            <i class="services-icon bi bi-braces"></i>
+                                            <i class="services-icon bi bi-braces" aria-hidden="true"></i>
                                         </div>
-
-                                        
                                     </div>
                                 </div>
 
@@ -260,10 +257,8 @@
                                         <p>Meski awalnya terlihat rumit, JavaScript sebenarnya logis dan menyenangkan ketika kita mulai memahami bagaimana cara membuat elemen web merespon tindakan pengguna.</p>
 
                                         <div class="services-icon-wrap d-flex justify-content-center align-items-center">
-                                            <i class="services-icon bi bi-stickies"></i>
+                                            <i class="services-icon bi bi-stickies" aria-hidden="true"></i>
                                         </div>
-
-                                       
                                     </div>
                                 </div>
 
@@ -273,30 +268,27 @@
                                             <h3 class="mb-0">Problem Solving</h3>
                                         </div>
 
-                                        <p>Pelajaran coding secara tidak langsung membentuk pola pikir problem solving—kita belajar berpikir step by step, mencoba berbagai pendekatan, dan terus belajar dari error.</p>
+                                        <p>Pelajaran coding secara tidak langsung membentuk pola pikir problem solving&mdash;kita belajar berpikir step by step, mencoba berbagai pendekatan, dan terus belajar dari error.</p>
 
                                         <div class="services-icon-wrap d-flex justify-content-center align-items-center">
-                                            <i class="services-icon bi-lightbulb"></i>
+                                            <i class="services-icon bi bi-lightbulb" aria-hidden="true"></i>
                                         </div>
-
-                                        
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    
                 </div>
             </section>
 
-
+            <!-- PROJECTS -->
             <section class="projects section-padding" id="section_4">
                 <div class="container">
                     <div class="row">
 
                         <div class="col-lg-8 col-md-8 col-12 ms-auto">
                             <div class="section-title-wrap d-flex justify-content-center align-items-center mb-4">
-                                <img src="images/project.jfif" class="avatar-image img-fluid" alt="">
+                                <img src="assets/images/project-avatar.jfif" class="avatar-image img-fluid" alt="Ilustrasi proyek" loading="lazy">
 
                                 <h2 class="text-white ms-4 mb-0">Projects</h2>
                             </div>
@@ -312,8 +304,8 @@
                                     <h3 class="projects-title">Lego</h3>
                                 </div>
 
-                                <a href="images/projects/1.jpg" class="popup-image">
-                                    <img src="images/projects/1.jpg" class="projects-image img-fluid" alt="">
+                                <a href="assets/images/projects/lego.jpg" class="popup-image" aria-label="Lihat proyek Lego">
+                                    <img src="assets/images/projects/lego.jpg" class="projects-image img-fluid" alt="Proyek kerajinan Lego" loading="lazy">
                                 </a>
                             </div>
                         </div>
@@ -326,8 +318,8 @@
                                     <h3 class="projects-title">Certificate</h3>
                                 </div>
 
-                                <a href="images/projects/3.jpg" class="popup-image">
-                                    <img src="images/projects/3.jpg" class="projects-image img-fluid" alt="">
+                                <a href="assets/images/projects/certificate.jpg" class="popup-image" aria-label="Lihat proyek Certificate">
+                                    <img src="assets/images/projects/certificate.jpg" class="projects-image img-fluid" alt="Proyek desain poster certificate" loading="lazy">
                                 </a>
                             </div>
                         </div>
@@ -335,13 +327,13 @@
                         <div class="col-lg-4 col-md-6 col-12">
                             <div class="projects-thumb">
                                 <div class="projects-info">
-                                    <small class="projects-tag">Edit </small>
+                                    <small class="projects-tag">Editing</small>
 
-                                    <h3 class="projects-title">Vidio</h3>
+                                    <h3 class="projects-title">Video</h3>
                                 </div>
 
-                                <a href="images/projects/2.jpg" class="popup-image">
-                                    <img src="images/projects/2.jpg" class="projects-image img-fluid" alt="">
+                                <a href="assets/images/projects/video.jpg" class="popup-image" aria-label="Lihat proyek Video">
+                                    <img src="assets/images/projects/video.jpg" class="projects-image img-fluid" alt="Proyek editing video" loading="lazy">
                                 </a>
                             </div>
                         </div>
@@ -350,113 +342,107 @@
                 </div>
             </section>
 
+            <!-- CONTACT -->
             <section class="contact section-padding" id="section_5">
-                    <div class="container">
-                        <div class="row">
+                <div class="container">
+                    <div class="row">
 
-                            <div class="col-lg-6 col-md-8 col-12">
-                                <div class="section-title-wrap d-flex justify-content-center align-items-center mb-5">
-                                    <img src="images/aerial-view-man-using-computer-laptop-wooden-table.jfif" class="avatar-image img-fluid" alt="">
+                        <div class="col-lg-6 col-md-8 col-12">
+                            <div class="section-title-wrap d-flex justify-content-center align-items-center mb-5">
+                                <img src="assets/images/contact-avatar.jfif" class="avatar-image img-fluid" alt="Ilustrasi bekerja di depan laptop" loading="lazy">
 
-                                    <h2 class="text-white ms-4 mb-0">Say Hi</h2>
-                                </div>
+                                <h2 class="text-white ms-4 mb-0">Say Hi</h2>
                             </div>
-
-                            <div class="clearfix"></div>
-
-                            <div class="col-lg-3 col-md-6 col-12 pe-lg-0">
-                                <div class="contact-info contact-info-border-start d-flex flex-column">
-                                    <strong class="site-footer-title d-block mb-3">Komunitas</strong>
-
-                                    <ul class="footer-menu">
-                                        <li class="footer-menu-item"><a href="https://discord.gg/JrahJyGj" class="footer-menu-link" target="_blank">Discord</a></li>
-
-                                        <li class="footer-menu-item"><a href="https://youtube.com/@szheey?si=e6rfvkh-ByFxws6d" class="footer-menu-link" target="_blank">Youtube</a></li>
-
-                                        <li class="footer-menu-item"><a href="https://whatsapp.com/channel/0029Vb5l4zl9mrGZnnjKJv1C" class="footer-menu-link" target="_blank">Channel WhatsApp</a></li>
-
-                                    </ul>
-
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Social media</strong>
-
-                                    <ul class="social-icon">
-                                        <li class="social-icon-item"><a href="https://wa.me/62895636806093" class="social-icon-link bi-whatsapp" target="_blank"></a></li>
-
-                                        <li class="social-icon-item"><a href="https://www.instagram.com/teristian_" class="social-icon-link bi-instagram" target="_blank"></a></li>
-
-                                        <li class="social-icon-item"><a href="https://www.tiktok.com/@dimmjongun_?_t=ZS-8viX5ajh7Pc&_r=1" class="social-icon-link bi-tiktok" target="_blank"></a></li>
-
-                                        <li class="social-icon-item"><a href="dhttps://youtube.com/@szheey?si=e6rfvkh-ByFxws6d" class="social-icon-link bi-youtube" target="_blank"></a></li>
-                                    </ul>
-
-                                    
-                                </div>
-                            </div>
-
-                            <div class="col-lg-3 col-md-6 col-12 ps-lg-0">
-                                <div class="contact-info d-flex flex-column">
-                                    <strong class="site-footer-title d-block mb-3">Tentang</strong>
-
-                                    <p class="mb-2">
-                                        Dimas adalah pengembang web pemula. Jangan ragu untuk menghubungi saya.
-                              </p>
-
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Email</strong>
-
-                                    <p>
-                                        <a href="https://mail.google.com/mail/u/0/#search/dimasteristiansugiyono%40gmail.com?compose=new" target="_blank">
-                                            dimas@gmail.com
-                                        </a>
-                                    </p>
-
-                                    <strong class="site-footer-title d-block mt-4 mb-3">Telp</strong>
-
-                                    <p class="mb-0">
-                                        <a href="https://wa.me/62895636806093" target="_blank">
-                                            +62 895-6368-06093
-                                        </a>
-                                    </p>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-6 col-12 mt-5 mt-lg-0">
-                                <form action="#" method="get" class="custom-form contact-form" role="form">
-                                    <div class="row">
-                                        <div class="col-lg-6 col-md-6 col-12">
-                                            <div class="form-floating">
-                                                <input type="text" name="name" id="name" class="form-control" placeholder="Name" required="">
-                                                
-                                                <label for="floatingInput">Masukan nama</label>
-                                            </div>
-                                        </div>
-
-                                        <div class="col-lg-6 col-md-6 col-12"> 
-                                            <div class="form-floating">
-                                                <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control" placeholder="Email address" required="">
-                                                
-                                                <label for="floatingInput">Masukan email</label>
-                                            </div>
-                                        </div>
-
-                                        
-
-                                        <div class="col-lg-12 col-12">
-                                            <div class="form-floating">
-                                                <textarea class="form-control" id="message" name="message" placeholder="Tell me about the project"></textarea>
-                                                
-                                                <label for="floatingTextarea">Masukan pesan</label>
-                                            </div>
-                                        </div>
-
-                                        <div class="col-lg-3 col-12 ms-auto">
-                                            <button type="submit" class="form-control" onclick="alert('Pesan telah terkirim')">Kirim</button>
-                                        </div>
-
-                                    </div>
-                                </form>
-                            </div>
-
                         </div>
+
+                        <div class="clearfix"></div>
+
+                        <div class="col-lg-3 col-md-6 col-12 pe-lg-0">
+                            <div class="contact-info contact-info-border-start d-flex flex-column">
+                                <strong class="site-footer-title d-block mb-3">Komunitas</strong>
+
+                                <ul class="footer-menu">
+                                    <li class="footer-menu-item"><a href="https://discord.gg/JrahJyGj" class="footer-menu-link" target="_blank" rel="noopener noreferrer">Discord</a></li>
+
+                                    <li class="footer-menu-item"><a href="https://youtube.com/@szheey?si=e6rfvkh-ByFxws6d" class="footer-menu-link" target="_blank" rel="noopener noreferrer">Youtube</a></li>
+
+                                    <li class="footer-menu-item"><a href="https://whatsapp.com/channel/0029Vb5l4zl9mrGZnnjKJv1C" class="footer-menu-link" target="_blank" rel="noopener noreferrer">Channel WhatsApp</a></li>
+                                </ul>
+
+                                <strong class="site-footer-title d-block mt-4 mb-3">Social media</strong>
+
+                                <ul class="social-icon">
+                                    <li class="social-icon-item"><a href="https://wa.me/62895636806093" class="social-icon-link bi-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"></a></li>
+
+                                    <li class="social-icon-item"><a href="https://www.instagram.com/teristian_" class="social-icon-link bi-instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"></a></li>
+
+                                    <li class="social-icon-item"><a href="https://www.tiktok.com/@dimmjongun_?_t=ZS-8viX5ajh7Pc&amp;_r=1" class="social-icon-link bi-tiktok" target="_blank" rel="noopener noreferrer" aria-label="TikTok"></a></li>
+
+                                    <li class="social-icon-item"><a href="https://youtube.com/@szheey?si=e6rfvkh-ByFxws6d" class="social-icon-link bi-youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube"></a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 ps-lg-0">
+                            <div class="contact-info d-flex flex-column">
+                                <strong class="site-footer-title d-block mb-3">Tentang</strong>
+
+                                <p class="mb-2">
+                                    Dimas adalah pengembang web pemula. Jangan ragu untuk menghubungi saya.
+                                </p>
+
+                                <strong class="site-footer-title d-block mt-4 mb-3">Email</strong>
+
+                                <p class="mb-0 text-break">
+                                    <a href="mailto:dimasteristiansugiyono@gmail.com">
+                                        dimasteristiansugiyono@gmail.com
+                                    </a>
+                                </p>
+
+                                <strong class="site-footer-title d-block mt-4 mb-3">Telp</strong>
+
+                                <p class="mb-0">
+                                    <a href="https://wa.me/62895636806093" target="_blank" rel="noopener noreferrer">
+                                        +62 895-6368-06093
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-12 mt-5 mt-lg-0">
+                            <form action="#" method="get" class="custom-form contact-form" role="form">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="form-floating">
+                                            <input type="text" name="name" id="name" class="form-control" placeholder="Nama" required>
+
+                                            <label for="name">Masukkan nama</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="form-floating">
+                                            <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" class="form-control" placeholder="Email" required>
+
+                                            <label for="email">Masukkan email</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-12 col-12">
+                                        <div class="form-floating">
+                                            <textarea class="form-control" id="message" name="message" placeholder="Pesan"></textarea>
+
+                                            <label for="message">Masukkan pesan</label>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-lg-3 col-12 ms-auto">
+                                        <button type="submit" class="form-control">Kirim</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
                     </div>
                 </div>
             </section>
@@ -470,9 +456,9 @@
                     <div class="col-lg-12 col-12">
                         <div class="copyright-text-wrap">
                             <p class="mb-0">
-                                <span class="copyright-text">Copyright © 2025 <a href="#">Dimas Portofolio</a></span>
-                                Design: 
-                                <a rel="sponsored" href="#section_2" >Dimm Jong Un</a>
+                                <span class="copyright-text">Copyright &copy; 2026 <a href="#section_1">Dimas Portofolio</a></span>
+                                Design:
+                                <a href="#section_2">Dimm Jong Un</a>
                             </p>
                         </div>
                     </div>
@@ -482,13 +468,11 @@
         </footer>
 
         <!-- JAVASCRIPT FILES -->
-        <script src="js/jquery.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/jquery.sticky.js"></script>
-        <script src="js/click-scroll.js"></script>
-        <script src="js/jquery.magnific-popup.min.js"></script>
-        <script src="js/magnific-popup-options.js"></script>
-        <script src="js/custom.js"></script>
+        <script src="assets/js/vendor/jquery.min.js"></script>
+        <script src="assets/js/vendor/bootstrap.min.js"></script>
+        <script src="assets/js/vendor/jquery.sticky.js"></script>
+        <script src="assets/js/vendor/jquery.magnific-popup.min.js"></script>
+        <script src="assets/js/main.js"></script>
 
     </body>
 </html>
